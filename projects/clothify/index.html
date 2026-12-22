@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e0c">
+  <title>Clothify — Wahaj Ansari</title>
+  <meta name="description" content="How the Clothify team turned clothing photos into a digital wardrobe and weather-aware weekly outfit planner using computer vision.">
+  <meta property="og:title" content="Clothify — Wahaj Ansari">
+  <meta property="og:description" content="How the Clothify team turned clothing photos into a digital wardrobe and weather-aware weekly outfit planner using computer vision.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mohammedansari499.github.io/projects/clothify/">
+  <link rel="canonical" href="https://mohammedansari499.github.io/projects/clothify/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <script>
+    // Reserve the compact header until the menu has initialized.
+    document.documentElement.classList.add("starting");
+    document.addEventListener("DOMContentLoaded", () => document.documentElement.classList.remove("starting"));
+    try {
+      if (localStorage.getItem("portfolio-theme") === "light") {
+        document.documentElement.dataset.theme = "light";
+        document.querySelector('meta[name="theme-color"]').content = "#f6f3ea";
+      }
+    } catch {}
+  </script>
+  <link rel="preload" href="../../assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../css/tokens.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+  <link rel="stylesheet" href="../../css/case-study.css">
+  <script type="module" src="../../js/study.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+    <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="left" viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="enlarge" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+  </svg>
+  <header class="header">
+    <div class="bar">
+      <a class="logo" href="../../#home" aria-label="Wahaj Ansari. Home">Wahaj Ansari<span>.</span></a>
+      <button hidden class="menu" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+      <nav id="nav" aria-label="Main">
+        <a href="../../#work" aria-current="true">Work</a>
+        <a href="../../#about">About</a>
+        <a href="../../#experience">Experience</a>
+        <a href="../../#education">Education</a>
+        <a class="download" href="../../assets/public-resume.pdf" download="Wahaj-Ansari-Resume.pdf">Résumé <svg aria-hidden="true"><use href="#download"/></svg></a>
+        <a class="contact-link" href="../../#contact">Contact <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </nav>
+      <button class="theme" hidden aria-label="Switch to light theme">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6m12.8 12.8L20 20M4 20l1.6-1.6M18.4 5.6 20 4"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9.3 9.3 0 0 1-11-11A9.2 9.2 0 1 0 21 14Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="case-page clothify" id="main" tabindex="-1">
+    <article class="wrap">
+      <a class="back text-link" href="../../#clothify"><svg aria-hidden="true"><use href="#left"/></svg> Back to portfolio</a>
+      <header class="case-head">
+        <div class="opening">
+          <p class="label role">Full-stack AI · 2024–2026</p>
+          <h1>Cloth<span>ify</span></h1>
+          <p class="deck">Our team built a digital wardrobe that turns a clothing photo into a searchable item and helps plan a week of outfits.</p>
+          <dl class="metadata">
+            <dt>Project</dt><dd>Team project · MJCET</dd>
+            <dt>Vision</dt><dd>PyTorch, TorchVision, OpenCV</dd>
+            <dt>App</dt><dd>React, Flask, MongoDB</dd>
+          </dl>
+          <a class="text-link source-link" href="https://github.com/mohammedansari499/Clothify-w">View on GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+        <div>
+          <figure class="study-image">
+            <a class="zoom-link" href="../../assets/projects/tops.jpeg" aria-label="Enlarge image of Garment classification" aria-haspopup="dialog">
+              <img src="../../assets/projects/tops.jpeg" width="1128" height="565" alt="Rows of shirts with predicted categories, colour names and swatches in Clothify." loading="eager">
+              <span aria-hidden="true"><svg><use href="#enlarge"/></svg></span>
+            </a>
+            <figcaption><strong>Garment classification.</strong> The Tops view pairs each photo with its predicted garment type and colour swatches. Two blue shirts can have very different palettes.</figcaption>
+          </figure>
+        </div>
+      </header>
+
+      <section class="chapter split">
+        <div>
+          <p class="label">The problem</p>
+          <h2>What goes with this shirt?</h2>
+        </div>
+        <div class="prose">
+          <p>It’s easy to take a photo of a shirt. It’s harder to find it again among dozens of photos, remember when you last wore it and decide what goes with it tomorrow.</p>
+          <p>We wanted one upload to answer two practical questions. What kind of garment is this, and which colours should the planner use when comparing it with the rest of the wardrobe?</p>
+        </div>
+      </section>
+
+      <section class="chapter feature-row">
+        <div>
+          <p class="label">Digital wardrobe</p>
+          <h2>From upload to archive</h2>
+          <p>We built the interface in React with Vite and Tailwind CSS. From the wardrobe, a user can upload an image, search existing items or filter by garment type.</p>
+          <p>A Flask REST API validates incoming files and coordinates image analysis. JWT authentication identifies the account, and MongoDB stores the garment record, category and colour swatches for later searches and plans.</p>
+        </div>
+        <figure class="study-image">
+            <a class="zoom-link" href="../../assets/projects/wardrobe.png" aria-label="Enlarge image of Digital wardrobe" aria-haspopup="dialog">
+              <img src="../../assets/projects/wardrobe.png" width="1101" height="554" alt="Wardrobe page with a clothing upload area, totals, category filters and search." loading="lazy">
+              <span aria-hidden="true"><svg><use href="#enlarge"/></svg></span>
+            </a>
+            <figcaption><strong>Digital wardrobe.</strong> The upload control and category filters share one page, so users can check whether a new item appears in the right place.</figcaption>
+          </figure>
+      </section>
+
+      <section class="chapter">
+        <p class="label">Image analysis</p>
+        <h2>One photograph, two predictions</h2>
+        <ol class="flow" aria-label="Image processing workflow">
+          <li><h3>Prepare the image</h3><p>After upload, the pipeline resizes and normalizes the image for the classifier. Cropping the garment region helps keep the wall or floor from dominating the colour analysis.</p></li>
+          <li><h3>Identify the garment</h3><p>MobileNetV2 predicts the garment category. When two labels are hard to distinguish, the pipeline can use CLIP to compare the image with the candidate descriptions.</p></li>
+          <li><h3>Extract the palette</h3><p>OpenCV converts RGB pixels to CIELAB, where distances better reflect perceived colour differences. KMeans groups similar pixels to identify the dominant colour and supporting swatches.</p></li>
+        </ol>
+      </section>
+
+      <section class="chapter feature-row reverse">
+        <div>
+          <p class="label">Smart planner</p>
+          <h2>Dress for the day</h2>
+          <p>The planner starts with available garments grouped by category. It scores candidate combinations for colour contrast and compatibility, then factors in the occasion and local weather.</p>
+          <p>The city and optional calendar context help distinguish a workday from a casual outing. Users can change the plan when their schedule does.</p>
+        </div>
+        <figure class="study-image">
+            <a class="zoom-link" href="../../assets/projects/planner.png" aria-label="Enlarge image of Smart Planner" aria-haspopup="dialog">
+              <img src="../../assets/projects/planner.png" width="1119" height="567" alt="Hyderabad weather, calendar connection and weekly plan controls." loading="lazy">
+              <span aria-hidden="true"><svg><use href="#enlarge"/></svg></span>
+            </a>
+            <figcaption><strong>Smart Planner.</strong> The planner shows local conditions alongside controls to connect a calendar, generate a new week or review a saved plan.</figcaption>
+          </figure>
+      </section>
+
+      <section class="chapter feature-row">
+        <div>
+          <p class="label">Weekly outfits</p>
+          <h2>Make room for variety</h2>
+          <p>Suppose a blue shirt pairs well with neutral trousers, but the user wore it yesterday. Wear tracking lets us apply a repetition penalty. Another suitable top can move ahead while the blue shirt stays available.</p>
+          <p>We use that ranking to generate seven days of outfits. Users can review the garments for each day and regenerate combinations that don’t suit them.</p>
+        </div>
+        <figure class="study-image">
+            <a class="zoom-link" href="../../assets/projects/week.jpeg" aria-label="Enlarge image of Planned outfits" aria-haspopup="dialog">
+              <img src="../../assets/projects/week.jpeg" width="1109" height="558" alt="Monday to Thursday outfit columns showing tops, bottoms, shoes and accessories." loading="lazy">
+              <span aria-hidden="true"><svg><use href="#enlarge"/></svg></span>
+            </a>
+            <figcaption><strong>Planned outfits.</strong> The weekly view groups individual pieces by day and occasion. Monday’s work outfit and Tuesday’s casual outfit use different garments.</figcaption>
+          </figure>
+      </section>
+
+      <section class="chapter feature-row reverse">
+        <div>
+          <p class="label">Saved collections</p>
+          <h2>Keep what works</h2>
+          <p>A high score can suggest a combination, but only the wearer can decide if it feels right. Collections let people save outfits they like and revisit them without generating a new week.</p>
+        </div>
+        <figure class="study-image">
+            <a class="zoom-link" href="../../assets/projects/collection.jpeg" aria-label="Enlarge image of Collections" aria-haspopup="dialog">
+              <img src="../../assets/projects/collection.jpeg" width="1103" height="554" alt="Two saved outfits in a favourites collection." loading="lazy">
+              <span aria-hidden="true"><svg><use href="#enlarge"/></svg></span>
+            </a>
+            <figcaption><strong>Collections.</strong> Each saved combination brings its component garments back together for reuse.</figcaption>
+          </figure>
+      </section>
+
+      <section class="chapter evaluation">
+        <p class="label">Team results</p>
+        <h2>What the model measured</h2>
+        <dl class="results">
+          <div><dt>Garment classification accuracy</dt><dd>86%</dd></div>
+          <div><dt>Dominant-colour identification accuracy</dt><dd>85%</dd></div>
+        </dl>
+        <p class="standfirst">These figures measure separate recognition tasks. Neither measures how often a person likes or wears a suggested outfit.</p>
+        <p class="note">Sources · Updated project résumé for model results. Clothify team report, Chapter 7 and Figures 11.8, 11.9 and 11.11–11.13 for the application views. Presented at NSCADF’25, MJCET, on 22 April 2025.</p>
+      </section>
+
+      <section class="chapter split">
+        <div>
+          <p class="label">Lessons &amp; next steps</p>
+          <h2>Where recognition falls short</h2>
+        </div>
+        <div class="prose">
+          <p>A large background can survive the crop, lighting can shift the apparent colour, and a patterned shirt may have no single representative shade. Similar cuts can also confuse a category classifier. Each error can change which outfits the planner considers.</p>
+          <p>Our next tests would compare the same garment under different lighting and backgrounds. We would also let users correct a swatch or category and evaluate their outfit preferences separately from recognition accuracy.</p>
+        </div>
+      </section>
+      <div class="end-links">
+        <a href="../../#work" class="text-link"><svg aria-hidden="true"><use href="#left"/></svg> All projects</a>
+        <a class="next" href="../weld-ai/">
+          <span class="label">Next project</span>
+          <strong>Weld AI <svg aria-hidden="true"><use href="#right"/></svg></strong>
+        </a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 Mohammed Abdul Wahaj Ansari</span>
+    <a href="#main">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a>
+  </footer>
+  <dialog class="viewer" aria-label="Clothify image viewer" aria-describedby="viewer-caption">
+    <div class="viewer-bar">
+      <span class="label" data-counter></span>
+      <button class="size-toggle" aria-pressed="false">Zoom in</button>
+      <button class="close" autofocus aria-label="Close image viewer">Close <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+    <div class="stage" tabindex="0" role="region" aria-label="Enlarged image"></div>
+    <div class="viewer-controls">
+      <button data-step="-1" aria-label="Previous image"><svg aria-hidden="true"><use href="#left"/></svg></button>
+      <p id="viewer-caption" aria-live="polite" aria-atomic="true"></p>
+      <button data-step="1" aria-label="Next image"><svg aria-hidden="true"><use href="#right"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>

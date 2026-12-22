@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <pattern id="print" width="135" height="45" patternUnits="userSpaceOnUse">
+      <path d="M0 3h123M0 12h111M0 21h123M0 30h121M0 39h90" stroke="#252921" stroke-width="4"/>
+    </pattern>
+    <filter id="shadow"><feDropShadow dx="3" dy="10" stdDeviation="7" flood-opacity=".45"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3"/></filter>
+    <g id="sheet">
+      <rect x="0" y="0" width="310" height="400" fill="#efe8d3"/>
+      <path d="M19 22h272M19 28h272M19 94h272" stroke="#26302d" stroke-width="2"/>
+      <text x="21" y="79" font-family="Georgia,serif" font-weight="bold" font-size="57" fill="#1a211d" letter-spacing="-4">The News</text>
+      <path d="M21 116H287M21 131H189" stroke="#1d251e" stroke-width="10"/>
+      <rect x="21" y="152" width="268" height="225" fill="url(#print)"/>
+    </g>
+  </defs>
+  <rect width="640" height="360" fill="#762224"/>
+  <g filter="url(#shadow)">
+    <use href="#sheet" transform="translate(32 71) rotate(-10)"/>
+    <g transform="translate(321 20) rotate(9)">
+      <use href="#sheet"/>
+      <path d="M18 151h272" stroke="#171e1b" stroke-width="56"/>
+      <text x="107" y="196" font-family="Georgia,serif" font-size="150" fill="#f6e9c2">“</text>
+      <path d="M39 229H263M39 247H185" stroke="#f52a2b" opacity=".66" stroke-width="12"/>
+    </g>
+  </g>
+  <path d="M83 236l149-27" stroke="#f52a2b" opacity=".66" stroke-width="14"/>
+  <rect width="640" height="360" filter="url(#grain)" opacity=".28" style="mix-blend-mode:overlay"/>
+</svg>

@@ -1,0 +1,57 @@
+@font-face {
+  font-family: "Bodoni Moda";
+  src: url("../assets/fonts/bodoni-moda.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Manrope;
+  src: url("../assets/fonts/manrope.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../assets/fonts/jetbrains-mono.woff2") format("woff2");
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --bg: #090e0c;
+  --surface: #0f1815;
+  --text: #f6f4ec;
+  --muted: #b7c2bc;
+  --line: #dff7ee2d;
+  --edge: #deeee680;
+  --red: #ef3035;
+  --accent: #ff6465;
+  --mint: #8dd1b2;
+  --focus: #ff9589;
+  --forest: #153d31;
+  --warm: #d7b8a2;
+  --plate: #12221d;
+  --display: "Bodoni Moda", "Times New Roman", serif;
+  --sans: Manrope, Arial, sans-serif;
+  --mono: "JetBrains Mono", Consolas, monospace;
+  --gutter: clamp(22px, 5vw, 108px);
+  --bar: clamp(76px, 6vw, 100px);
+  --gap: clamp(28px, 4vw, 76px);
+  --block: clamp(72px, 8vw, 144px);
+  --ease: cubic-bezier(.2,.7,.24,1);
+}
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f6f3ea;
+  --surface: #e9ede4;
+  --text: #112e24;
+  --muted: #47594e;
+  --line: #203d303d;
+  --edge: #233f3480;
+  --red: #bc1e2d;
+  --accent: #ae1928;
+  --mint: #176646;
+  --focus: #a21424;
+  --forest: #b6cfc0;
+  --warm: #784938;
+  --plate: #dce7db;
+}

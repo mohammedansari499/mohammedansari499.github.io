@@ -1,0 +1,150 @@
+@media (max-width: 1080px) {
+  #nav { margin-left: 4vw; gap: 2vw }
+  #nav a { letter-spacing: .12em }
+  .hero-layout { min-height: max(52vw, 490px) }
+  .role { letter-spacing: .16em; gap: 12px }
+  .intro { max-width: 24em }
+  .actions .explore { padding-inline: 20px; gap: 16px }
+  .profile { gap: 6% }
+  .timeline>* { grid-template-columns: 27% 29% 1fr }
+  .degrees { grid-template-columns: 24% 1fr 1fr; gap: 4% }
+  .timeline .date { letter-spacing: 0 }
+  #work .label { letter-spacing: .04em }
+}
+@media (max-width: 890px) {
+  :root { --bar: 68px }
+  .bar { flex-wrap: wrap }
+  .theme { margin: 0 8px 0 auto }
+  .theme::before { display: none }
+  .menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    order: 2;
+    margin-right: -10px;
+  }
+  .menu span { width: 22px; height: 1.5px; background: var(--text); transition: transform .2s }
+  .menu[aria-expanded="true"] span:first-child { transform: translateY(3.75px) rotate(45deg) }
+  .menu[aria-expanded="true"] span:last-child { transform: translateY(-3.75px) rotate(-45deg) }
+  #nav { order: 3; flex: 1 0 100%; margin: 0; flex-wrap: wrap; gap: 0 16px }
+  #nav a { font-size: .6875rem; letter-spacing: .11em }
+  #nav .download { margin-left: 0 }
+  .header:has(.menu[hidden]) { position: static }
+  .starting #nav, .menu[aria-expanded="false"]:not([hidden])+#nav { display: none }
+  .menu[aria-expanded="true"]+#nav {
+    position: absolute;
+    inset: 100% 0 auto;
+    background: var(--bg);
+    padding: 12px var(--gutter) 30px;
+    border-bottom: 1px solid var(--edge);
+    flex-direction: column;
+    align-items: stretch;
+    max-height: calc(100dvh - var(--bar));
+    overflow-y: auto;
+    box-shadow: 0 24px 30px #0003;
+  }
+  .menu[aria-expanded="true"]+#nav a { font-size: .88rem; padding-block: 4px }
+  .actions .explore { padding-inline: 15px; gap: 10px; height: 46px }
+  .hero-layout { min-height: 440px }
+  .caption { gap: 15px }
+  .caption a { font-size: .8rem }
+  .coordinates { letter-spacing: .03em }
+  .results { gap: 18px }
+  .role { font-size: .7rem; letter-spacing: .11em }
+  .role::before { width: 22px }
+  .features:has(article[hidden]) article { display: block }
+  .features:has(article[hidden]) .project-cover { max-width: 600px }
+  .profile { grid-template-columns: 36% 1fr; align-items: start }
+  .timeline>* { grid-template-columns: 41% 1fr; gap: 12px 5% }
+  .timeline .date { grid-column: 1/-1 }
+  .degrees { grid-template-columns: 1fr 1fr; gap: 24px }
+  .degrees .date, .degrees div:only-of-type { grid-column: 1/-1 }
+  .degrees .date span { display: inline; margin-left: 18px }
+  .index article { grid-template-columns: auto 1fr 1.15fr }
+  footer { justify-content: space-between }
+  footer span:nth-child(2) { order: 3; flex: 0 0 100% }
+}
+@media (max-width: 740px), (max-width: 890px) and (orientation: portrait) {
+  .hero-layout { padding: 30px 0 0; align-items: center; text-align: center; min-height: 0 }
+  .hero-layout::before { display: none }
+  .role { font-size: clamp(.68rem,2.7vw,.9rem); letter-spacing: .15em; gap: 12px }
+  .role::before { width: 1.9em }
+  #name { font-size: min(22.2vw,12.4svh,8rem); margin: .22em 0 0 }
+  .portrait {
+    position: relative;
+    width: 100%;
+    height: clamp(230px,min(83vw,39svh),420px);
+    margin-top: -.9em;
+    right: auto;
+    overflow: clip;
+  }
+  .portrait::before { content: ""; position: absolute; inset: 24% 0 0; background: var(--forest) }
+  .portrait img { left: 50%; width: auto; height: 124%; transform: translate(-50%,-13.25%) }
+  .identity { max-width: none; padding: 21px var(--gutter) 22px }
+  .intro { font-size: clamp(.96rem,3.8vw,1.12rem); max-width: 29em; line-height: 1.52 }
+  .actions { justify-content: center; margin-top: 18px }
+  .actions .explore { gap: 18px; padding-inline: 24px; height: 48px }
+  .caption { flex-direction: column; text-align: center; padding-block: 16px; gap: 12px }
+  .caption a { font-size: .83rem; display: block; max-width: 100% }
+  .caption .status::before { display: inline-block; margin-right: 10px; vertical-align: 2px }
+  .coordinates { gap: 9px; font-size: .7rem }
+  .coordinates span { padding-left: 10px; letter-spacing: .02em }
+  .coordinates svg { width: 16px }
+}
+@media (max-width: 740px) {
+  :root { --block: clamp(56px,13vw,86px); --gap: 30px }
+  .wrap { max-width: 560px }
+  h2 { font-size: clamp(2.75rem,12.2vw,4rem) }
+  .filters { gap: 0 19px; padding-bottom: 6px }
+  .filters button { font-size: .835rem; min-height: 44px; padding-bottom: 0 }
+  .filters [aria-pressed="true"]::after { bottom: 3px }
+  .features { grid-template-columns: 1fr }
+  .work-intro { min-height: 38vw }
+  .optic { width: 56% }
+  .work-title { margin-left: 49%; padding-block: 20px }
+  #work h2 { font-size: 10.8vw; max-width: 4.6em; line-height: 1 }
+  #work .work-title .label { display: none }
+  #work article .label { margin-top: 20px }
+  #work .label, .results dt { font-size: .69rem; letter-spacing: .025em }
+  .results { gap: 26px; margin: 20px 0 }
+  #truthsync { grid-template-columns: 1fr; gap: 24px; margin-top: 12px }
+  #truthsync figure { aspect-ratio: 16/9; min-height: 0 }
+  .index article { grid-template-columns: auto 1fr; gap: 16px; padding: 22px 0 }
+  .index article p { grid-column: 1/-1 }
+  .glyph { width: 48px; height: 52px }
+  .profile { display: flex; flex-direction: column; gap: 32px }
+  .profile h2 { font-size: clamp(2.75rem,12vw,4rem) }
+  .skills,.timeline>*,.degrees { grid-template-columns: 1fr }
+  .skills dt { padding: 18px 0 4px }
+  .skills dd { border: 0; padding: 0 0 18px }
+  .timeline>* { gap: 14px }
+  .timeline .date { padding-top: 0 }
+  .timeline div p:not(:first-child) { margin-top: 4px }
+  .degrees .date span { margin-left: 10px; letter-spacing: .02em }
+  .degrees h3 { margin-bottom: 8px }
+  .socials { gap: 22px }
+  .email-row { margin: 26px 0 42px; gap: 4px }
+  .email-row a { font-size: 4.68vw }
+  footer { flex-direction: column; align-items: start; gap: 6px; font-size: .71rem }
+  footer a { order: 4 }
+}
+@media (max-width: 580px) and (max-height: 715px) and (orientation: portrait) {
+  .hero-layout { padding-top: 20px }
+  .identity { padding-block: 16px }
+  .intro { font-size: .92rem }
+  .actions { margin-top: 12px }
+}
+@media (max-width: 374px) {
+  :root { --gutter: 17px; --bar: 60px }
+  .role { letter-spacing: .08em }
+  .intro { text-wrap: pretty }
+  .coordinates { font-size: .68rem; gap: 7px }
+  .coordinates span { padding-left: 8px }
+  .results { gap: 18px }
+  #work article .label { flex-wrap: wrap }
+  .results dt { font-size: .65rem }
+  .results dd { font-size: 1.52rem }
+  .email-row a { font-size: 4.75vw }
+  .socials { gap: 16px }
+}

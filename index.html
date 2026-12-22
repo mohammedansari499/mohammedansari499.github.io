@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e0c">
+  <title>Wahaj Ansari — AI &amp; Data Science Engineer</title>
+  <meta name="description" content="Portfolio of Mohammed Abdul Wahaj Ansari, a Hyderabad-based AI and Data Science engineer specializing in computer vision, deep learning and AI-powered applications.">
+  <meta property="og:title" content="Wahaj Ansari — AI &amp; Data Science Engineer">
+  <meta property="og:description" content="Computer vision, deep learning and full-stack AI projects by Mohammed Abdul Wahaj Ansari in Hyderabad, India.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mohammedansari499.github.io/">
+  <link rel="canonical" href="https://mohammedansari499.github.io/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <script>
+    // Reserve the compact header until the menu has initialized.
+    document.documentElement.classList.add("starting");
+    document.addEventListener("DOMContentLoaded", () => document.documentElement.classList.remove("starting"));
+    try {
+      if (localStorage.getItem("portfolio-theme") === "light") {
+        document.documentElement.dataset.theme = "light";
+        document.querySelector('meta[name="theme-color"]').content = "#f6f3ea";
+      }
+    } catch {}
+  </script>
+  <link rel="preload" href="./assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <!-- The path follows the original 392 × 567 photo. The file stays unmodified. -->
+      <clipPath id="portrait-edge" clipPathUnits="objectBoundingBox">
+        <path transform="scale(.00255102 .00176367)" d="M2 563V435Q44 416 87 394Q104 385 116 381L124 370Q128 356 135 352L133 333Q123 310 115 285Q109 288 106 268Q99 246 101 232Q101 220 110 225L108 216Q103 207 103 191C97 176 92 154 98 139Q103 121 118 105L133 85Q143 76 163 77C203 78 224 89 245 106C267 122 278 139 282 157C287 181 269 190 273 214L271 225Q277 220 278 237C279 258 273 285 262 284Q258 302 248 322L248 343L258 352L274 371C317 384 355 399 388 412L389 563Z"/>
+      </clipPath>
+    </defs>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+    <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/><circle cx="12" cy="12" r="1"/></symbol>
+  </svg>
+  <header class="header">
+    <div class="bar">
+      <a class="logo" href="#home" aria-label="Wahaj Ansari. Home">Wahaj Ansari<span>.</span></a>
+      <button hidden class="menu" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+      <nav id="nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a class="download" href="./assets/public-resume.pdf" download="Wahaj-Ansari-Resume.pdf">Résumé <svg aria-hidden="true"><use href="#download"/></svg></a>
+        <a class="contact-link" href="#contact">Contact <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </nav>
+      <button class="theme" hidden aria-label="Switch to light theme">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6m12.8 12.8L20 20M4 20l1.6-1.6M18.4 5.6 20 4"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9.3 9.3 0 0 1-11-11A9.2 9.2 0 1 0 21 14Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="home" aria-labelledby="name">
+      <div class="hero-layout">
+        <p class="label role">AI &amp; Data Science Engineer</p>
+        <h1 id="name"><span>Wahaj</span> Ansari</h1>
+        <picture class="portrait">
+          <source media="(max-width: 890px)" type="image/webp" srcset="./assets/photo-mobile.webp">
+          <img src="./assets/photo.png" width="392" height="567" alt="Portrait of Mohammed Abdul Wahaj Ansari" fetchpriority="high">
+        </picture>
+        <div class="identity">
+          <p class="intro">I build computer vision systems and AI&#8209;powered applications, from model training to full&#8209;stack deployment.</p>
+          <div class="actions">
+            <a class="explore" href="#work">View my work <svg aria-hidden="true"><use href="#down"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="caption">
+        <a href="#contact" class="status">Open to research, internships and freelance projects.</a>
+        <span class="coordinates label"><svg aria-hidden="true"><use href="#target"/></svg> Hyderabad, India <span>17°23′N &nbsp;78°29′E</span></span>
+      </div>
+    </section>
+
+    <section id="work" class="section" aria-labelledby="work-heading">
+      <div class="work-intro">
+        <div class="optic" aria-hidden="true">
+          <img src="./assets/lens.webp" srcset="./assets/lens-small.webp 900w, ./assets/lens.webp 1440w" sizes="(max-width: 740px) 56vw, 39vw" alt="" width="1440" height="1200" loading="lazy">
+        </div>
+        <div class="work-title">
+          <p class="label">Research &amp; development</p>
+          <h2 id="work-heading">Selected work<span>.</span></h2>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button aria-pressed="true" data-filter="all">All</button>
+          <button aria-pressed="false" data-filter="cv">Computer Vision</button>
+          <button aria-pressed="false" data-filter="full">Full-Stack AI</button>
+          <button aria-pressed="false" data-filter="nlp">GenAI &amp; NLP</button>
+          <button aria-pressed="false" data-filter="ml">Data &amp; ML</button>
+          <button aria-pressed="false" data-filter="community">Community</button>
+        </div>
+        <span class="sr-only" id="filter-result" role="status"></span>
+        <div class="features">
+          <article id="weld" data-group="cv">
+            <a href="./projects/weld-ai/" class="project-cover" aria-label="View Weld AI case study">
+              <img src="./assets/projects/crack.webp" width="640" height="640" alt="Annotated radiograph with a long crack and three porosity predictions" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="label">Industrial computer vision <span>2026</span></p>
+              <h3 id="weld-title">Weld AI</h3>
+              <p>During my DRDL research internship, I trained a detector to flag five types of weld defects in X-rays for human review.</p>
+              <p class="stack">PyTorch · MMDetection · Swin-Tiny · Cascade R-CNN</p>
+              <dl class="results">
+                <div><dt>Radiographs</dt><dd>8,043</dd></div>
+                <div><dt>Annotations</dt><dd>41,513</dd></div>
+                <div><dt>Defect classes</dt><dd>5</dd></div>
+              </dl>
+              <div class="project-actions">
+                <a class="text-link" href="./projects/weld-ai/">View case study<span class="sr-only"> for Weld AI</span> <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+                <a class="text-link" href="https://github.com/mohammedansari499/weld_ai">GitHub<span class="sr-only"> for Weld AI</span> <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article id="clothify" data-group="full cv">
+            <a href="./projects/clothify/" class="project-cover" aria-label="View Clothify case study">
+              <img src="./assets/projects/tops.jpeg" width="1128" height="565" alt="Clothify’s wardrobe with shirt categories and colour swatches" loading="lazy">
+            </a>
+            <div class="project-body">
+              <p class="label">Full-stack AI · Team project <span>2024–2026</span></p>
+              <h3 id="clothify-title">Clothify</h3>
+              <p>Our team built a wardrobe planner that identifies clothing from photos and suggests outfits based on weather and recent wear.</p>
+              <p class="stack">React · Flask · MongoDB · MobileNetV2 · OpenCV</p>
+              <dl class="results">
+                <div><dt>Classification accuracy</dt><dd>86%</dd></div>
+                <div><dt>Dominant-colour accuracy</dt><dd>85%</dd></div>
+              </dl>
+              <div class="project-actions">
+                <a class="text-link" href="./projects/clothify/">View case study<span class="sr-only"> for Clothify</span> <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+                <a class="text-link" href="https://github.com/mohammedansari499/Clothify-w">GitHub<span class="sr-only"> for Clothify</span> <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <article id="truthsync" data-group="nlp">
+          <figure>
+            <img src="./assets/work/truthsync.svg" alt="Illustration comparing passages from two newspaper columns" width="640" height="360" loading="lazy">
+            <figcaption>Illustration</figcaption>
+          </figure>
+          <div>
+            <p class="label">Natural language processing</p>
+            <h3>TruthSync</h3>
+            <p>I built a Python and Streamlit app that pairs an offline text classifier with live reporting from Google News RSS. Readers can open the sources and judge the evidence for themselves. The prediction alone can’t establish whether a claim is true.</p>
+            <a class="text-link" href="https://github.com/mohammedansari499/TruthSync">View on GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          </div>
+        </article>
+        <div class="index">
+          <article data-group="cv nlp">
+            <span class="glyph ocr" aria-hidden="true">Aa</span>
+            <h3>Probabilistic OCR Scanner <small>2025–2026</small></h3>
+            <p>Extends Tesseract with probabilistic language inference to recover obscured English characters and symbols in images and screenshots.</p>
+          </article>
+          <article data-group="nlp">
+            <span class="glyph" aria-hidden="true"><svg viewBox="0 0 28 28"><path d="M3 4h22v15H13l-6 5v-5H3zM8 10h12M8 14h7"/></svg></span>
+            <h3><a href="https://github.com/mohammedansari499/Internship-at-NullClass">GenAI Customer-Service Chatbot&nbsp;<svg aria-hidden="true"><use href="#diagonal"/></svg></a><small>2025</small></h3>
+            <p>Automates responses to text and image queries using Python, the Gemini API and Ollama. Built during my NullClass internship.</p>
+          </article>
+          <article data-group="cv nlp">
+            <span class="glyph" aria-hidden="true"><svg viewBox="0 0 28 28"><path d="M1 14Q14-5 27 14Q14 33 1 14Z"/><circle cx="14" cy="14" r="5"/></svg></span>
+            <h3>Gemini Vision Bot <small>2024–2025</small></h3>
+            <p>Explores how Gemini can analyse images, enhance them and generate descriptive captions.</p>
+          </article>
+          <article data-group="ml">
+            <span class="glyph" aria-hidden="true"><svg viewBox="0 0 28 28"><path d="M2 25 26 3M4 16h3m3-7h3m6 6h3m-11 5h3" stroke-width="2.4"/></svg></span>
+            <h3><a href="https://github.com/mohammedansari499/CODING-SAMURAI-INTERNSHIP-TASK">CodingSamurai ML Tasks <svg aria-hidden="true"><use href="#diagonal"/></svg></a><small>2025–2026</small></h3>
+            <p>Internship assignments covering house prices, iris classification, tweet sentiment, MNIST digits, customer churn and transfer learning for images.</p>
+          </article>
+          <article data-group="ml">
+            <span class="glyph" aria-hidden="true"><svg viewBox="0 0 28 28"><path d="M3 23v-7h4v7zm9 0V9h4v14zm9 0V3h4v20z"/></svg></span>
+            <h3><a href="https://github.com/mohammedansari499/veloria-tech-ml-intern-assignment">Veloria Tech ML Assignment&nbsp;<svg aria-hidden="true"><use href="#diagonal"/></svg></a><small>Coursework</small></h3>
+            <p>Collected and cleaned cricket match data and trained a random forest classifier to predict match winners.</p>
+          </article>
+          <article data-group="community">
+            <span class="glyph" aria-hidden="true"><svg viewBox="0 0 28 28"><circle cx="14" cy="14" r="11"/><ellipse cx="14" cy="14" rx="5" ry="11"/><path d="M3 14h22M5 8h18M5 20h18"/></svg></span>
+            <h3><a href="https://datanyx.in/">DATANYX <svg aria-hidden="true"><use href="#diagonal"/></svg></a><small>Community · Marketing lead</small></h3>
+            <p>Led outreach for AWS Cloud Club MJCET’s 24-hour datathon with a ₹1,00,000 prize pool. Our campaigns reached over 1,000 students and helped drive 300+ registrations.</p>
+          </article>
+        </div>
+        <details class="other">
+          <summary>Other work</summary>
+          <ul>
+            <li><a href="https://github.com/mohammedansari499/cybersec-doc">cybersec-doc</a> · Cybersecurity learning notes</li>
+            <li><a href="https://github.com/mohammedansari499/DevNest">DevNest</a> · Frontend experiment</li>
+            <li><a href="https://github.com/mohammedansari499/Jenkins-Tc">Jenkins-Tc</a> · Jenkins practice</li>
+            <li><a href="https://github.com/mohammedansari499/Practice_repo">Practice_repo</a> · Programming exercises</li>
+            <li><a href="https://github.com/mohammedansari499/ShopLedger">ShopLedger</a> · Legacy code exercise, forked from JayanGupta</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="wrap">
+        <div class="profile">
+          <div>
+            <p class="label">Mohammed Abdul Wahaj Ansari</p>
+            <h2 id="about-heading">About me<span>.</span></h2>
+          </div>
+          <div>
+            <p class="lead">I’m Wahaj, an AI and Data Science graduate based in Hyderabad.</p>
+            <p>My work spans computer vision, deep learning and full-stack AI. At DRDL, I studied how to catch faint defects in weld X-rays. With my Clothify team, I explored whether a photo of a shirt could help someone plan an outfit.</p>
+            <p>I like working on both sides of that process, from improving training data to designing the interface someone uses to make a decision.</p>
+            <p>I’m pursuing an M.Tech in Computer Science and Engineering alongside an MBA at Osmania University.</p>
+            <p class="label">English · Hindi · Urdu</p>
+          </div>
+        </div>
+        <h3 class="subhead">Technical expertise</h3>
+        <dl class="skills">
+          <dt>Machine learning &amp; computer vision</dt><dd>Python, PyTorch, TorchVision, MMDetection, OpenCV, CNNs, Transformers, object detection, MobileNetV2, deep learning</dd>
+          <dt>Generative AI &amp; NLP</dt><dd>Gemini API, Ollama, Hugging Face, NLP, RAG, prompt engineering</dd>
+          <dt>Data &amp; programming</dt><dd>Python, Java, C, MySQL, MongoDB, NumPy, Pandas, Scikit-learn, Matplotlib, R fundamentals, data cleaning and visualization</dd>
+          <dt>Web &amp; application development</dt><dd>React, Vite, Tailwind CSS, Flask, REST APIs, JavaScript, HTML, CSS, JWT</dd>
+          <dt>Development tools</dt><dd>Git, GitHub, VS Code</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="wrap">
+        <h2 id="experience-heading">Experience<span>.</span></h2>
+        <ol class="timeline">
+          <li>
+            <p class="date">05 Jan 2026 – 05 May 2026</p>
+            <div><h3>AI/ML Research Intern</h3><p>DRDL (DRDO), Hyderabad</p></div>
+            <div><p>Built a radiographic inspection pipeline for industrial non-destructive testing. I checked dataset integrity, trained the detector for sensitivity, evaluated it and visualized predictions.</p>
+              <a class="text-link" href="./projects/weld-ai/">Weld detection case study <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+            </div>
+          </li>
+          <li>
+            <p class="date">29 Dec 2025 – 29 Jan 2026</p>
+            <div><h3>Machine Learning Intern</h3><p>CodingSamurai</p></div>
+            <div><p>Completed machine learning assignments spanning regression, classification and neural networks.</p>
+              <a class="text-link" href="https://github.com/mohammedansari499/CODING-SAMURAI-INTERNSHIP-TASK">Assignment repository <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+            </div>
+          </li>
+          <li>
+            <p class="date">Oct 2025 – Nov 2025</p>
+            <div><h3>Data Analysis Intern</h3><p>Cognifyz Technologies</p></div>
+            <p>Cleaned and preprocessed restaurant data, explored patterns and prepared statistical summaries and visualizations.</p>
+          </li>
+          <li>
+            <p class="date">Sep 2025 – Oct 2025</p>
+            <div><h3>Data Science Intern</h3><p>NullClass</p></div>
+            <p>Built a GenAI customer-service chatbot. I designed prompts and integrated the Gemini API and Ollama to automate responses.</p>
+          </li>
+        </ol>
+        <h3 class="subhead">Leadership &amp; highlights</h3>
+        <div class="timeline">
+          <div>
+            <p class="date">Sep 2025 – Sep 2026</p>
+            <div><h4>Marketing Team Lead</h4><p><a href="https://www.linkedin.com/company/aws-cloud-club-mjcet/">AWS Cloud Club MJCET</a><br>Now AWS Student Builder Group MJCET</p></div>
+            <p>I led student outreach for DATANYX and promoted the AWS Game-On workshop on Linux game development with Amazon Q. I received a Certificate of Appreciation for my term.</p>
+          </div>
+          <div>
+            <p class="date">Apr – Jul 2025</p>
+            <div><h4>Presentations &amp; events</h4><p>MJCET, Hyderabad</p></div>
+            <p>I presented our team’s work on Clothify at NSCADF’25 on 22 April and participated in Expogenix’25 with the CS &amp; AI Department in July.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="wrap">
+        <h2 id="education-heading">Education<span>.</span></h2>
+        <div class="degrees">
+          <p class="date">2026–2028 <span>In progress · Concurrent</span></p>
+          <div><h3>M.Tech</h3><p>Computer Science and Engineering</p><p>Islamia College of Engineering &amp; Technology (ISL Engineering College), Osmania University, Hyderabad</p></div>
+          <div><h3>MBA</h3><p>Distance Education</p><p>Prof. G. Ram Reddy Centre for Distance Education (PGRRCDE), Osmania University</p></div>
+        </div>
+        <div class="degrees">
+          <p class="date">2022–2026 <span>Completed</span></p>
+          <div><h3>B.E.</h3><p>Artificial Intelligence and Data Science</p><p>Muffakham Jah College of Engineering and Technology (MJCET), Osmania University</p></div>
+        </div>
+        <details>
+          <summary>Earlier education</summary>
+          <p>2020–2022 · Intermediate, Narayana Junior College</p>
+          <p>2020 · CBSE, Sultan-ul-Uloom Public School</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <p class="label status">Available for collaboration</p>
+        <h2 id="contact-heading">Let’s work together<span>.</span></h2>
+        <p>Get in touch about internships, research or freelance projects.</p>
+        <div class="email-row">
+          <a href="mailto:Mohammedansari4u@gmail.com">Mohammedansari4u@gmail.com</a>
+          <button class="copy" aria-label="Copy email address" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg>
+          </button>
+          <span role="status" id="feedback"></span>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/mohammedansari499">GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a href="https://www.linkedin.com/in/mohammed-abdul-wahaj-ansari/">LinkedIn <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a href="https://orcid.org/0009-0008-4195-4966">ORCID <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Mohammed Abdul Wahaj Ansari</span>
+    <span>Hyderabad, Telangana, India · IST (UTC+05:30)</span>
+    <a href="#home">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a>
+  </footer>
+</body>
+</html>
