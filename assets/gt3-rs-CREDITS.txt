@@ -1,0 +1,14 @@
+Porsche 911 GT3 RS (992) — interactive portfolio illustration
+
+Based on “Yellow Porsche 911 GT3 RS — 992”, made with WillItBlender.
+https://willitblender.dev/assets/631920c3-eed7-415e-a7b6-c936a14dd682
+https://willitblender.dev/terms
+
+The geometry and textures were optimized for the web. The silver finish,
+red wheels, studio lighting and still views were adapted for this site.
+The model is a stylized exterior for personal use. The source identifies
+the Porsche design as requiring brand-owner permission for commercial use.
+This is an independent personal portfolio with no Porsche affiliation or endorsement.
+
+Three.js and its loader are covered by vendor/three-LICENSE.txt.
+The meshoptimizer decoder is covered by vendor/meshoptimizer-LICENSE.txt.

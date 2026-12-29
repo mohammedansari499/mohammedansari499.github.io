@@ -6,7 +6,6 @@ function projects() {
   const controls = document.querySelector(".filters");
   const buttons = [...controls.querySelectorAll("button")];
   const articles = [...document.querySelectorAll("[data-group]")];
-  const more = document.querySelector(".other");
   const status = document.querySelector("#filter-result");
 
   function select(filter) {
@@ -16,7 +15,6 @@ function projects() {
       article.hidden = filter !== "all" && !article.dataset.group.split(" ").includes(filter);
       if (!article.hidden) count++;
     });
-    more.hidden = filter !== "all";
     status.textContent = count + (count === 1 ? " project shown" : " projects shown");
   }
   controls.addEventListener("click", event => {
@@ -80,7 +78,7 @@ if ("IntersectionObserver" in window) {
   document.querySelectorAll("h2").forEach(h => entrances.observe(h));
 
   // Keep the static frame if motion is reduced, data saving is on or WebGL fails.
-  const stage = document.querySelector(".optic");
+  const stage = document.querySelector(".car-stage");
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   let loaded = false;
   function enhance() {

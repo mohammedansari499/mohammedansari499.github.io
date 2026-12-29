@@ -101,7 +101,7 @@
   .filters [aria-pressed="true"]::after { bottom: 3px }
   .features { grid-template-columns: 1fr }
   .work-intro { min-height: 38vw }
-  .optic { width: 56% }
+  .car-stage { width: 48% }
   .work-title { margin-left: 49%; padding-block: 20px }
   #work h2 { font-size: 10.8vw; max-width: 4.6em; line-height: 1 }
   #work .work-title .label { display: none }
