@@ -80,7 +80,7 @@
     overflow: clip;
   }
   .portrait::before { content: ""; position: absolute; inset: 24% 0 0; background: var(--forest) }
-  .portrait img { left: 50%; width: auto; height: 124%; transform: translate(-50%,-13.25%) }
+  .portrait img { left: 50%; width: auto; height: 112%; transform: translate(-50%,4px) }
   .identity { max-width: none; padding: 21px var(--gutter) 22px }
   .intro { font-size: clamp(.96rem,3.8vw,1.12rem); max-width: 29em; line-height: 1.52 }
   .actions { justify-content: center; margin-top: 18px }
